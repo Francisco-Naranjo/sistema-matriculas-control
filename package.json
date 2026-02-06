@@ -1,0 +1,6 @@
+{
+  "name": "sistemas-matriculas-control",
+  "version": "1.0.0",
+  "description": "Sistema de Matrículas - Control de Configuración",
+  "main": "app.js"
+}
